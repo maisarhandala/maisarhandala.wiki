@@ -1,0 +1,36 @@
+Welcome to the maisarhandala wiki!
+<!doctyepe html>
+<html>
+<body>
+<p> natacha amo vc </p>
+<input placeholder='eletronic signature'>
+<br>
+<input type='Date'>
+</body>
+</html>
+<!doctype html>
+<html>
+<body>
+<input placeholder='say something...'>
+<br>
+<button>post</button>
+</body>
+</html>
+<!doctype html>
+<html>
+<body>
+<p>Start date:</p>
+<input type='date'>
+<p>End date:</p>
+<input type='Date'>
+</body>
+</html>
+<!doctype html>
+<html>
+ <body>
+  <h4>tell us wat you think</h4>
+<input>
+<button>submit</button>
+</body>
+</html>
+
